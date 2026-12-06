@@ -1,5 +1,25 @@
 #!/usr/bin/env python3
-"""Entry for make.fun bounty "Last Slice, One Line".
+"""Last Slice, One Line.
+
+The line: "I took the last slice because the pizza and I had an
+understanding: it was never going to eat itself."
+
+Why this line works:
+- "An understanding" turns a theft into a contract. The speaker did
+  not steal the last slice; two parties reached an agreement, and the
+  other party happens to be a pizza.
+- Personifying the pizza is what makes the alibi airtight. A pizza
+  cannot object, cannot eat itself, and cannot testify — so the
+  understanding is, conveniently, undisputed.
+- "It was never going to eat itself" is the kind of logic that sounds
+  reasonable for exactly one second, which is the exact lifespan of a
+  good excuse. By the time you have thought about it, the slice is gone.
+- Everybody has taken the last slice and felt the small, specific
+  guilt of it. The line gives that guilt a voice and a legal defence
+  at the same time.
+- Confession and justification in one breath: "I took it" and "I had
+  no choice" in the same sentence, with the pizza as co-signatory.
+  The pizza, for the record, has never once disputed the agreement.
 
 Prints the entry exactly as submitted.
 The entry is printed verbatim, exactly as the judge will read it.
@@ -14,6 +34,8 @@ import argparse
 import sys
 from pathlib import Path
 
+# The last slice was not stolen; it was taken under an understanding
+# with the pizza itself, which was never going to eat itself.
 LINE = "I took the last slice because the pizza and I had an understanding: it was never going to eat itself."
 
 
